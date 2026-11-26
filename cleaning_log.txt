@@ -1,0 +1,10 @@
+Raw rows loaded: 2480
+Removed 35 duplicate rows
+Dropped 0 rows with unparseable dates
+Dropped 89 rows dated after 2026-11-26
+Rescaled 9 discounts entered as whole percentages
+Filled 68 missing Segment values from customer history
+Marked 56 missing City values as 'Unknown'
+Recovered 44 missing Quantity values from Sales/Price
+Dropped 1 invalid rows (non-positive quantity/sales)
+Clean rows written: 2355 -> data/cleaned/superstore_india_clean.csv
